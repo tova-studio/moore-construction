@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-04T02:24:25.705Z",
+  "slug": "mooreconstruction",
+  "name": "Moore Construction",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Builders & carpenters",
+    "niche": "builders & carpenters",
+    "group": "Trades & construction"
+  },
+  "contact": {
+    "phone": "+64275499670",
+    "email": "nathan@mooreconstruction.co.nz",
+    "address": "31 Hayton Rd, Christchurch",
+    "hours": [
+      "Mo,Tu,We,Th,Fr,Sa,Su 09:00-17:00"
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/192860154121345",
+    "instagram": "https://www.instagram.com/mooreconstruction.nz"
+  },
+  "about": {
+    "overview": "Nathan joined Moore Construction in 2000. After completing his carpentry apprenticeship, Nathan developed his skills and experience in residential construction and specialist concrete structures. Progressing from leading hand to General Manager to Managing Director after taking over Moore Construction in 2014. Nathan enjoys the fast paced and involved role in an ever-developing company. Nathan sees our projects through from tender documentation, negotiation to completion and final hand over.",
+    "tagline": "Home - Moore Construction",
+    "services": [
+      "Projects",
+      "Christchurch",
+      "Queenstown",
+      "Services",
+      "Piling",
+      "Civil Construction"
+    ]
+  },
+  "before": {
+    "url": "http://www.mooreconstruction.co.nz/",
+    "domain": "mooreconstruction.co.nz",
+    "finalUrl": "https://mooreconstruction.co.nz/",
+    "title": "Home - Moore Construction",
+    "pages": 7,
+    "score": 47,
+    "assessedAt": "2026-12-03T14:14:25.306Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2022, 4 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "10 of 12 images have no alt text (accessibility and SEO)."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/moore-construction/",
+    "repoUrl": "https://github.com/tova-studio/moore-construction",
+    "generator": "claude",
+    "accent": "#e56c70",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-04T02:24:25.705Z"
+  }
+}
